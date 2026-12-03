@@ -1,5 +1,7 @@
 # Omega Recomp
 
-Omega Recomp befindet sich im privaten Test. Es gibt noch keinen öffentlichen Build.
+English · [Deutsch](README.de.md) · [Español](README.es.md)
 
-[Zur Omega-Community auf Discord](https://discord.gg/gcXVwveMM6)
+Omega Recomp is in private testing. There is no public build yet.
+
+[Join the Omega community on Discord](https://discord.gg/gcXVwveMM6)
