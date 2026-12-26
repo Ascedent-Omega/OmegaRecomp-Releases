@@ -2,13 +2,15 @@
 
 <a href="README.md">English</a> &nbsp;·&nbsp; <strong>Deutsch</strong> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português (Brasil)</a>
 
-<img src="assets/omega-wordmark.webp" width="370" alt="Omega Recomp">
+<img src="assets/omega-wordmark.webp" width="286" alt="Omega Recomp">
 
 <h1>Omega Recomp · 1.0.0</h1>
 
 Deine Klassiker, Mods und Spielstände in einer Bibliothek.
 
 <a href="https://github.com/Ascedent-Omega/OmegaRecomp-Releases/releases">Veröffentlichungen</a> &nbsp;·&nbsp; <a href="#faq">FAQ</a> &nbsp;·&nbsp; <a href="https://discord.gg/gcXVwveMM6">Discord</a>
+
+<img src="assets/horizont.png" width="100%" alt="Ein Zug überquert den See unter einer Sternwarte im Polarlicht.">
 
 </div>
 

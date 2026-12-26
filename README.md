@@ -2,13 +2,15 @@
 
 <strong>English</strong> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português (Brasil)</a>
 
-<img src="assets/omega-wordmark.webp" width="370" alt="Omega Recomp">
+<img src="assets/omega-wordmark.webp" width="286" alt="Omega Recomp">
 
 <h1>Omega Recomp · 1.0.0</h1>
 
 One library for your classic games, mods and saves.
 
 <a href="https://github.com/Ascedent-Omega/OmegaRecomp-Releases/releases">Releases</a> &nbsp;·&nbsp; <a href="#faq">FAQ</a> &nbsp;·&nbsp; <a href="https://discord.gg/gcXVwveMM6">Discord</a>
+
+<img src="assets/horizont.png" width="100%" alt="A train crosses the lake below a mountaintop observatory lit by the northern lights.">
 
 </div>
 
