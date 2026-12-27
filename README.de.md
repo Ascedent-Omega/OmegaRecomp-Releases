@@ -10,7 +10,7 @@ Deine Klassiker, Mods und Spielstände in einer Bibliothek.
 
 <a href="https://github.com/Ascedent-Omega/OmegaRecomp-Releases/releases">Veröffentlichungen</a> &nbsp;·&nbsp; <a href="#faq">FAQ</a> &nbsp;·&nbsp; <a href="https://discord.gg/gcXVwveMM6">Discord</a>
 
-<img src="assets/horizont.png" width="100%" alt="Ein Zug überquert den See unter einer Sternwarte im Polarlicht.">
+<img src="assets/editions.png" width="100%" alt="Die 16 Editionssymbole der Bibliothek, die bei fehlendem Cover erscheinen">
 
 </div>
 
@@ -25,11 +25,7 @@ In Johto mit deinem alten Team weiterspielen oder dieselbe Reise mit einer neuen
 3. **Mods verwalten.** Prüfe, für welche Edition und Version eine Mod gedacht ist und welche anderen Mods sie voraussetzt. Vor dem Start siehst du auf der Spielseite, was aktiv ist.
 
 <details>
-<summary><strong>Bibliothek und Sprachwahl ansehen</strong></summary>
-
-Vorschau der Desktop-App mit einem Testprofil. Spielzeit und Orden sind Beispiele.
-
-![Die Bibliothek mit Kristall, dem aktuellen Spielstand und den Knöpfen zum Weiterspielen und für Details](assets/library-de.png)
+<summary><strong>Sprachwahl ansehen</strong></summary>
 
 ![Verfügbare Sprachen und die Auswahl der Spielsprache für Kristall](assets/language-de.png)
 
@@ -54,8 +50,6 @@ Für eine kurze Runde gibt es **Mew’s Relic Rally**. Verschiebe eine Reihe, br
 ## Spiele und Geräte
 
 Die Bibliothek umfasst 16 Pokémon-Editionen. Welche Funktionen und Spielabschnitte verfügbar sind, hängt von der Edition und dem Gerät ab.
-
-![Die 16 Editionssymbole der Bibliothek, die bei fehlendem Cover erscheinen](assets/editions.png)
 
 | Ursprüngliches System | Editionen |
 | --- | --- |

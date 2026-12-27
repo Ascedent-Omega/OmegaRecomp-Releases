@@ -10,7 +10,7 @@ One library for your classic games, mods and saves.
 
 <a href="https://github.com/Ascedent-Omega/OmegaRecomp-Releases/releases">Releases</a> &nbsp;·&nbsp; <a href="#faq">FAQ</a> &nbsp;·&nbsp; <a href="https://discord.gg/gcXVwveMM6">Discord</a>
 
-<img src="assets/horizont.png" width="100%" alt="A train crosses the lake below a mountaintop observatory lit by the northern lights.">
+<img src="assets/editions.png" width="100%" alt="Geometric emblems for all 16 editions, shown when no cover is available">
 
 </div>
 
@@ -25,11 +25,7 @@ Pick up your old journey in Johto or start a second one with a different look. C
 3. **Select Manage mods.** Check the edition, version and dependencies each mod needs. Confirm what’s active on the game page before you start.
 
 <details>
-<summary><strong>See the library and language picker</strong></summary>
-
-Preview from the desktop app using a test profile. The time and badges are examples.
-
-![The library with a Crystal save and controls for continuing or opening the game page](assets/library-en.png)
+<summary><strong>See the language picker</strong></summary>
 
 ![Language files available on this device and options for preparing Brazilian Portuguese](assets/language-en.png)
 
@@ -54,8 +50,6 @@ For a shorter session, try **Mew’s Relic Rally**. Slide a row to match three r
 ## Games and devices
 
 The library covers 16 Pokémon editions. Features and playable areas vary by edition and device.
-
-![Geometric emblems for all 16 editions, shown when no cover is available](assets/editions.png)
 
 | Original system | Editions |
 | --- | --- |

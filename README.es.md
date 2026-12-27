@@ -10,7 +10,7 @@ Tus clásicos, mods y partidas en una sola biblioteca.
 
 <a href="https://github.com/Ascedent-Omega/OmegaRecomp-Releases/releases">Versiones</a> &nbsp;·&nbsp; <a href="#faq">FAQ</a> &nbsp;·&nbsp; <a href="https://discord.gg/gcXVwveMM6">Discord</a>
 
-<img src="assets/horizont.png" width="100%" alt="Un tren cruza el lago bajo un observatorio de montaña y la aurora boreal.">
+<img src="assets/editions.png" width="100%" alt="Emblemas de las 16 ediciones que aparecen cuando no hay portada">
 
 </div>
 
@@ -25,11 +25,7 @@ Tus clásicos, mods y partidas en una sola biblioteca.
 3. **Selecciona Gestionar mods.** Comprueba la edición, la versión y los requisitos de cada mod. La ficha del juego te muestra cuáles están activos antes de jugar.
 
 <details>
-<summary><strong>Ver la biblioteca y los idiomas</strong></summary>
-
-Vista previa de la aplicación de escritorio con un perfil de prueba. El tiempo de juego y las medallas son ejemplos.
-
-![Biblioteca con una partida de Cristal y las opciones de continuar y ver detalles](assets/library-es.png)
+<summary><strong>Ver la selección de idioma</strong></summary>
 
 ![Idiomas disponibles en el dispositivo y opción de preparar el portugués de Brasil](assets/language-es.png)
 
@@ -54,8 +50,6 @@ Para una partida rápida, prueba **Mew’s Relic Rally**. Desliza una fila para 
 ## Juegos y dispositivos
 
 La biblioteca incluye 16 ediciones de Pokémon. Las funciones y zonas disponibles dependen del juego y del dispositivo.
-
-![Emblemas de las 16 ediciones que aparecen cuando no hay portada](assets/editions.png)
 
 | Sistema original | Ediciones |
 | --- | --- |
