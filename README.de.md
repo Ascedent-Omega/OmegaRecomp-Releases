@@ -16,13 +16,24 @@ Deine Klassiker, Mods und Spielstände in einer Bibliothek.
 
 > **Wir bereiten die erste öffentliche Version vor.** Hier gibt es noch kein Installationspaket. Sobald es verfügbar ist, siehst du bei der Veröffentlichung, auf welchen Geräten die Version läuft und welche Datei du brauchst.
 
-In Johto mit deinem alten Team weiterspielen oder dieselbe Reise mit einer neuen Grafik beginnen? Wähle das Spiel in deiner Bibliothek. Dort findest du deine Spielstände, die aktiven Mods und den Startknopf. Dafür brauchst du eine aktive ModCompass-Mitgliedschaft und eine unterstützte Spieldatei aus deinem eigenen Bestand.
+In Johto mit deinem alten Team weiterspielen oder dieselbe Reise mit einer neuen Grafik beginnen? Auf der Spielseite findest du deine Spielstände, die aktiven Mods und den Startknopf. Dafür brauchst du ein freigeschaltetes ModCompass-Konto, eine Internetverbindung und eine unterstützte Kopie deines eigenen Spiels.
 
 ## So geht’s mit Pokémon Kristall
 
 1. **Spiel importieren.** Wähle Kristall und importiere eine unterstützte Kopie deines eigenen Moduls. Sichere deinen bisherigen Spielstand vorher.
-2. **Spielstand auswählen.** Setze deine Reise fort oder lege zum Ausprobieren einen neuen Speicherplatz an. Die Sprache des Spiels lässt sich unabhängig vom Launcher einstellen. Für manche Sprachen brauchst du eine weitere passende Modulkopie.
+2. **Spielstand auswählen.** Setze deine Reise fort oder lege zum Ausprobieren einen neuen Speicherplatz an. Unter **Sprache** auf der Spielseite wählst du die Texte für Kristall aus. Für brasilianisches Portugiesisch kannst du mit einer passenden US-Version **Sprache vorbereiten** wählen.
 3. **Mods verwalten.** Prüfe, für welche Edition und Version eine Mod gedacht ist und welche anderen Mods sie voraussetzt. Vor dem Start siehst du auf der Spielseite, was aktiv ist.
+
+<details>
+<summary><strong>Bibliothek und Sprachwahl ansehen</strong></summary>
+
+Vorschau der Desktop-App mit einem Testprofil. Spielzeit und Orden sind Beispiele.
+
+![Die Bibliothek mit Kristall, dem aktuellen Spielstand und den Knöpfen zum Weiterspielen und für Details](assets/library-de.png)
+
+![Verfügbare Sprachen und die Auswahl der Spielsprache für Kristall](assets/language-de.png)
+
+</details>
 
 | Was du ausprobieren möchtest | Passende Mod |
 | --- | --- |
@@ -30,7 +41,7 @@ In Johto mit deinem alten Team weiterspielen oder dieselbe Reise mit einer neuen
 | Ein neues Abenteuer in Kanto beginnen | **Kanto Ascendant (KASC)** für die jeweils angegebene Edition |
 | Durch eine Welt aus gefaltetem Papier wandern | **Origami Ascendant (OASC)** für passende Editionen auf dem Game Boy Advance |
 
-Mods sind freiwillig und werden separat installiert. Kombiniere nur Versionen, die das jeweilige Mod-Team füreinander empfiehlt.
+Diese drei Mods sind optional und werden separat installiert. Kombiniere nur Versionen, die das jeweilige Mod-Team füreinander empfiehlt.
 
 ## Zusammen auf derselben Route
 
@@ -44,6 +55,8 @@ Für eine kurze Runde gibt es **Mew’s Relic Rally**. Verschiebe eine Reihe, br
 
 Die Bibliothek umfasst 16 Pokémon-Editionen. Welche Funktionen und Spielabschnitte verfügbar sind, hängt von der Edition und dem Gerät ab.
 
+![Die 16 Editionssymbole der Bibliothek, die bei fehlendem Cover erscheinen](assets/editions.png)
+
 | Ursprüngliches System | Editionen |
 | --- | --- |
 | Game Boy | Rot, Blau, Gelb |
@@ -56,6 +69,13 @@ Wir testen auf Windows, macOS, Linux, Android und iOS. Die Versionen für Handhe
 ## FAQ
 
 <details>
+<summary><strong>Kann ich das große Intro behalten?</strong></summary>
+
+Ja. **Original** spielt die ganze Ω-Animation ab. Unter **Intro und Modul** in den Launcher-Einstellungen kannst du **Kurz** für einen schnelleren Start oder **Aus** für einen Start ohne beide Animationen wählen. Wenn du sie schon ausgeschaltet hattest, bleibt das so.
+
+</details>
+
+<details>
 <summary><strong>Sind Spiele im Download enthalten?</strong></summary>
 
 Nein. Verwende nur Spieldateien, die du nutzen darfst. Wir respektieren die Arbeit der Kreativen und Publisher. Omega liefert keine ROMs, Schlüssel oder Links zu ROM-Seiten. Aktuelle kommerzielle Spiele, darunter Titel für Switch und Switch 2, lassen sich über Omega weder installieren noch starten.
@@ -65,21 +85,23 @@ Nein. Verwende nur Spieldateien, die du nutzen darfst. Wir respektieren die Arbe
 <details>
 <summary><strong>Kann ich die Sprache pro Spiel wählen?</strong></summary>
 
-Launcher und Spiele merken sich ihre Sprache getrennt. Für die elf Editionen auf Game Boy, Game Boy Color und Game Boy Advance gibt es zusammen 41 zusätzliche Sprachprofile. Deutsch und brasilianisches Portugiesisch stehen für alle elf zur Verfügung. Frühere Sprachimporte lassen sich weiterverwenden, wenn Edition und Version passen. Manche Profile benötigen zusätzlich das passende englische Grundspiel. Die fünf DS-Editionen verwenden derzeit den Originaltext.
+Launcher und Spiele merken sich ihre Sprache getrennt. Für die elf Editionen auf Game Boy, Game Boy Color und Game Boy Advance gibt es zusammen 41 zusätzliche Sprachprofile. Deutsch und brasilianisches Portugiesisch stehen für alle elf zur Verfügung.
+
+Frühere Sprachimporte kannst du mit demselben Konto weiterverwenden, wenn Edition und Revision passen. Für Game Boy Advance brauchst du zusätzlich die passende englische US-Version. Für die fünf DS-Editionen gibt es keine zusätzlichen Uni-Language-Profile.
 
 </details>
 
 <details>
 <summary><strong>Kann ich die Bibliothek ohne Anmeldung öffnen?</strong></summary>
 
-Du brauchst eine aktive ModCompass-Mitgliedschaft. Wenn die Anmeldung scheitert, prüfe zuerst deine Internetverbindung und deinen Kontostatus.
+Nein. Melde dich mit einem freigeschalteten ModCompass-Konto an. Omega prüft deinen Zugang regelmäßig online. Prüfe bei Anmeldeproblemen die Verbindung und deinen Kontostatus.
 
 </details>
 
 <details>
 <summary><strong>Mein Spielstand sieht falsch aus. Was soll ich tun?</strong></summary>
 
-Speichere zunächst nichts darüber. Prüfe Konto, Edition, Speicherplatz, aktive Mods, Spielzeit und Orden. Weichen lokaler Stand und Cloud voneinander ab, sichere beide Kopien, bevor du dich entscheidest.
+Überschreibe den Spielstand vorerst nicht. Prüfe Konto, Edition, Speicherplatz, aktive Mods, Spielzeit und Orden. Weichen lokaler Stand und Cloud voneinander ab, sichere beide Kopien, bevor du dich entscheidest.
 
 </details>
 

@@ -16,13 +16,24 @@ Tus clásicos, mods y partidas en una sola biblioteca.
 
 > **Estamos preparando la primera versión pública.** Aún no hay instalador. Cuando esté disponible, encontrarás los dispositivos compatibles y el archivo que necesitas en la página de versiones.
 
-¿Quieres volver a Johto con tu equipo de siempre o empezar otra aventura con un estilo visual distinto? Elige el juego en tu biblioteca para ver las partidas guardadas, consultar los mods activos y jugar. Necesitas una cuenta de ModCompass con acceso activo y una copia compatible de tu propio juego.
+¿Quieres volver a Johto con tu equipo de siempre o empezar otra aventura con un estilo visual distinto? Elige el juego para ver las partidas guardadas, consultar los mods activos y jugar. Necesitas una cuenta aprobada de ModCompass, conexión a internet y una copia compatible de tu propio juego.
 
 ## Pruébalo con Pokémon Cristal
 
 1. **Importa tu juego.** Selecciona Cristal e importa una copia compatible de tu cartucho. Antes de empezar, guarda una copia de seguridad de tu partida.
-2. **Elige una partida.** Continúa la aventura o crea otra partida para probar un mod. Puedes elegir el idioma del juego por separado del idioma de la aplicación. Algunos idiomas requieren otra copia compatible del cartucho.
-3. **Abre Gestionar mods.** Comprueba la edición, la versión y los requisitos de cada mod. La ficha del juego te muestra cuáles están activos antes de jugar.
+2. **Elige una partida.** Continúa la aventura o crea otra partida para probar un mod. En la ficha de Cristal, abre **Idioma** para cambiar los textos del juego. Si tienes una copia compatible de EE. UU., elige **Preparar idioma** para jugar en portugués de Brasil.
+3. **Selecciona Gestionar mods.** Comprueba la edición, la versión y los requisitos de cada mod. La ficha del juego te muestra cuáles están activos antes de jugar.
+
+<details>
+<summary><strong>Ver la biblioteca y los idiomas</strong></summary>
+
+Vista previa de la aplicación de escritorio con un perfil de prueba. El tiempo de juego y las medallas son ejemplos.
+
+![Biblioteca con una partida de Cristal y las opciones de continuar y ver detalles](assets/library-es.png)
+
+![Idiomas disponibles en el dispositivo y opción de preparar el portugués de Brasil](assets/language-es.png)
+
+</details>
 
 | Si quieres… | Busca… |
 | --- | --- |
@@ -30,7 +41,7 @@ Tus clásicos, mods y partidas en una sola biblioteca.
 | Empezar otra aventura en Kanto | **Kanto Ascendant (KASC)** para la edición indicada por sus autores |
 | Explorar un mundo inspirado en la papiroflexia | **Origami Ascendant (OASC)** para ediciones compatibles de Game Boy Advance |
 
-Los mods son opcionales y se instalan por separado. Combina solo las versiones que sus autores indiquen como compatibles.
+Estos tres mods son opcionales y se instalan por separado. Combina solo las versiones que sus autores indiquen como compatibles.
 
 ## Encuentra a tus amigos en la misma ruta
 
@@ -44,6 +55,8 @@ Para una partida rápida, prueba **Mew’s Relic Rally**. Desliza una fila para 
 
 La biblioteca incluye 16 ediciones de Pokémon. Las funciones y zonas disponibles dependen del juego y del dispositivo.
 
+![Emblemas de las 16 ediciones que aparecen cuando no hay portada](assets/editions.png)
+
 | Sistema original | Ediciones |
 | --- | --- |
 | Game Boy | Rojo, Azul, Amarillo |
@@ -56,6 +69,13 @@ Estamos probando las versiones para Windows, macOS, Linux, Android e iOS. Las ve
 ## FAQ
 
 <details>
+<summary><strong>¿Puedo conservar la introducción completa?</strong></summary>
+
+Sí. **Original** reproduce la animación completa de Ω. En los ajustes del lanzador, abre **Inicio y cartucho** y elige **Breve** para empezar antes o **No** para desactivar ambas animaciones. Si ya las habías desactivado, se respeta tu elección.
+
+</details>
+
+<details>
 <summary><strong>¿La descarga incluye los juegos?</strong></summary>
 
 No. Utiliza únicamente archivos que tengas derecho a usar. Respetamos el trabajo de los creadores y las editoras. Omega no ofrece ROMs, claves ni enlaces a páginas de ROMs. Los juegos comerciales actuales, incluidos los de Switch y Switch 2, no se pueden instalar ni ejecutar desde Omega.
@@ -65,14 +85,16 @@ No. Utiliza únicamente archivos que tengas derecho a usar. Respetamos el trabaj
 <details>
 <summary><strong>¿Puedo elegir un idioma para cada juego?</strong></summary>
 
-El idioma del menú y el de cada juego se guardan por separado. Las once ediciones de Game Boy, Game Boy Color y Game Boy Advance suman 41 perfiles de idioma adicionales. Todas admiten alemán y portugués de Brasil. Puedes reutilizar archivos de idioma si coinciden la edición y la versión. Algunos perfiles requieren también el juego base correspondiente en inglés. Las cinco ediciones de DS usan por ahora el texto original.
+El idioma del menú y el de cada juego se guardan por separado. Las once ediciones de Game Boy, Game Boy Color y Game Boy Advance suman 41 perfiles de idioma adicionales. Todas admiten alemán y portugués de Brasil.
+
+Inicia sesión con la misma cuenta para reutilizar los idiomas importados que coincidan con la edición y la revisión del juego. Para Game Boy Advance también necesitas la versión estadounidense en inglés correspondiente. Las cinco ediciones de DS no tienen perfiles adicionales de Uni-Language.
 
 </details>
 
 <details>
 <summary><strong>¿Puedo abrir la biblioteca sin iniciar sesión?</strong></summary>
 
-Necesitas una cuenta de ModCompass con acceso activo. Si no puedes iniciar sesión, comprueba tu conexión y el estado de tu cuenta antes de reinstalar la aplicación.
+No. Inicia sesión con una cuenta aprobada de ModCompass. Omega comprueba periódicamente tu acceso por internet. Si no puedes iniciar sesión, revisa la conexión y el estado de la cuenta.
 
 </details>
 

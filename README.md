@@ -16,13 +16,24 @@ One library for your classic games, mods and saves.
 
 > **Preparing the first public build.** There is no installer on this page yet. When a build is available, the release will list the devices it runs on and the files you need.
 
-Pick up your old journey in Johto or start a second one with a different look. Choose a game in your library to see its save slots, active mods and launch options together. You’ll need an active ModCompass membership and your own supported game file.
+Pick up your old journey in Johto or start a second one with a different look. Choose a game to see its save slots, active mods and launch options together. You’ll need an approved ModCompass account, an internet connection and your own supported game file.
 
 ## Try it with Pokémon Crystal
 
 1. **Import your game.** Select Crystal and choose a supported dump from your own cartridge. Keep a backup of your original save.
-2. **Choose a slot.** Continue an existing journey or create a fresh slot to try a mod. You can set the game language separately from the launcher. Some languages require another matching cartridge dump.
-3. **Open Manage mods.** Check which game, version and dependencies each mod needs. Confirm what’s active on the game page before you start.
+2. **Choose a slot.** Continue your journey or create a fresh slot to try a mod. Open **Language** on the game page to choose the text you want in Crystal. If you have a compatible US copy, you can select **Prepare language** for Brazilian Portuguese.
+3. **Select Manage mods.** Check the edition, version and dependencies each mod needs. Confirm what’s active on the game page before you start.
+
+<details>
+<summary><strong>See the library and language picker</strong></summary>
+
+Preview from the desktop app using a test profile. The time and badges are examples.
+
+![The library with a Crystal save and controls for continuing or opening the game page](assets/library-en.png)
+
+![Language files available on this device and options for preparing Brazilian Portuguese](assets/language-en.png)
+
+</details>
 
 | If you want to … | Look for … |
 | --- | --- |
@@ -30,7 +41,7 @@ Pick up your old journey in Johto or start a second one with a different look. C
 | Try a different adventure in Kanto | **Kanto Ascendant (KASC)** for the edition listed by the mod author |
 | Explore a paper-inspired world | **Origami Ascendant (OASC)** for compatible Game Boy Advance editions |
 
-Mods are optional and installed separately. Only combine versions that the authors list as compatible.
+These three mods are optional and installed separately. Only combine versions that the authors list as compatible.
 
 ## Meet on the same route
 
@@ -44,6 +55,8 @@ For a shorter session, try **Mew’s Relic Rally**. Slide a row to match three r
 
 The library covers 16 Pokémon editions. Features and playable areas vary by edition and device.
 
+![Geometric emblems for all 16 editions, shown when no cover is available](assets/editions.png)
+
 | Original system | Editions |
 | --- | --- |
 | Game Boy | Red, Blue, Yellow |
@@ -56,6 +69,13 @@ Windows, macOS, Linux, Android and iOS are in testing. The handheld and console 
 ## FAQ
 
 <details>
+<summary><strong>Can I keep the full intro?</strong></summary>
+
+Yes. **Original** plays the full Ω animation. In the launcher settings, open **Intro and cartridge** and choose **Short** for a quicker start or **Off** to skip both animations. If you already turned them off, that choice stays in place.
+
+</details>
+
+<details>
 <summary><strong>Does a download include games?</strong></summary>
 
 No. Use game files you have the right to use. We respect creators and publishers. Omega supplies no ROMs, keys or links to ROM sites. Modern commercial games, including Switch and Switch 2 titles, cannot be installed or launched through Omega.
@@ -65,14 +85,16 @@ No. Use game files you have the right to use. We respect creators and publishers
 <details>
 <summary><strong>Can I play in another language?</strong></summary>
 
-The launcher and each game remember their languages separately. The eleven Game Boy, Game Boy Color and Game Boy Advance editions have 41 additional language profiles between them. All eleven support German and Brazilian Portuguese. Language files from a previous import can be reused if they match the edition and revision. Some profiles also need the matching English base game. The five DS editions currently use the original game text.
+The launcher and each game remember their languages separately. The eleven Game Boy, Game Boy Color and Game Boy Advance editions have 41 additional language profiles between them. All eleven support German and Brazilian Portuguese.
+
+Sign in with the same account to reuse an earlier language import that matches the edition and revision. For Game Boy Advance you’ll also need the matching English US game. The five DS editions have no extra Uni-Language profiles.
 
 </details>
 
 <details>
 <summary><strong>Can I open the library without signing in?</strong></summary>
 
-An active ModCompass membership is required. If sign-in fails, check your connection and account status before reinstalling.
+No. Sign in with an approved ModCompass account. Omega periodically checks your access online. If sign-in fails, check your connection and account status.
 
 </details>
 

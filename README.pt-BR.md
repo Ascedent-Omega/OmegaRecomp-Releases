@@ -16,13 +16,24 @@ Seus clássicos, mods e jogos salvos em uma só biblioteca.
 
 > **Estamos preparando a primeira versão pública.** Ainda não há instalador disponível. Quando a versão sair, a página de downloads vai indicar os aparelhos compatíveis e o arquivo certo para cada um.
 
-Quer voltar a Johto com a sua equipe de sempre ou começar uma jornada com um visual diferente? Escolha o jogo na biblioteca para ver os seus jogos salvos, conferir os mods ativos e jogar. Você precisa de uma conta ModCompass com acesso ativo e de uma cópia compatível do seu próprio jogo.
+Quer voltar a Johto com a sua equipe de sempre ou começar uma jornada com um visual diferente? Escolha o jogo na biblioteca para ver seus jogos salvos, conferir os mods ativos e jogar. Você precisa de uma conta aprovada no ModCompass, de conexão com a internet e de uma cópia compatível do seu próprio jogo.
 
 ## Experimente com Pokémon Crystal
 
 1. **Importe o jogo.** Selecione Crystal e importe uma cópia compatível do seu cartucho. Antes de começar, faça um backup do seu jogo salvo.
-2. **Escolha onde salvar.** Continue a sua aventura ou crie um novo espaço para testar um mod. Você pode escolher o idioma do jogo separadamente do idioma do aplicativo. Alguns idiomas exigem outra cópia compatível do cartucho.
-3. **Abra Gerenciar mods.** Confira a edição, a versão e os requisitos de cada mod. A página do jogo mostra quais estão ativos antes de você começar.
+2. **Escolha um jogo salvo.** Continue sua aventura ou crie um novo espaço para testar um mod. Para jogar em português do Brasil, abra **Idioma** na página do jogo. Se a sua versão dos EUA for compatível, escolha **Preparar idioma**.
+3. **Selecione Gerenciar mods.** Confira a edição, a versão e os requisitos de cada mod. A página do jogo mostra quais estão ativos antes de você começar.
+
+<details>
+<summary><strong>Ver a biblioteca e a seleção de idioma</strong></summary>
+
+Prévia do aplicativo para computador com um perfil de teste. O tempo de jogo e as insígnias são exemplos.
+
+![Biblioteca com um jogo salvo do Crystal e as opções de continuar e ver detalhes](assets/library-pt-br.png)
+
+![Idiomas disponíveis no aparelho e opção de preparar o português do Brasil](assets/language-pt-br.png)
+
+</details>
 
 | O que você quer fazer? | Procure por |
 | --- | --- |
@@ -30,7 +41,7 @@ Quer voltar a Johto com a sua equipe de sempre ou começar uma jornada com um vi
 | Viver outra aventura em Kanto | **Kanto Ascendant (KASC)** para a edição indicada pela equipe do mod |
 | Explorar um mundo inspirado em dobraduras | **Origami Ascendant (OASC)** para edições compatíveis de Game Boy Advance |
 
-Os mods são opcionais e instalados à parte. Só combine versões que os autores indiquem como compatíveis.
+Esses três mods são opcionais e instalados à parte. Só combine versões que os autores indiquem como compatíveis.
 
 ## Encontre seus amigos na mesma rota
 
@@ -44,6 +55,8 @@ Quer uma partida rápida? Em **Mew’s Relic Rally**, deslize uma fileira para a
 
 A biblioteca reúne 16 edições de Pokémon. Os recursos e as áreas disponíveis variam de acordo com o jogo e o aparelho.
 
+![Símbolos das 16 edições exibidos quando não há capa disponível](assets/editions.png)
+
 | Sistema original | Edições |
 | --- | --- |
 | Game Boy | Red, Blue, Yellow |
@@ -51,9 +64,16 @@ A biblioteca reúne 16 edições de Pokémon. Os recursos e as áreas disponíve
 | Game Boy Advance | Ruby, Sapphire, Emerald, FireRed, LeafGreen |
 | Nintendo DS | Platinum, HeartGold, SoulSilver, Black, White |
 
-Estamos testando as versões para Windows, macOS, Linux, Android e iOS. As versões para consoles e portáteis são experimentais. Na Apple TV, os primeiros testes são com Crystal e importação por código QR pelo celular. Algumas capas levam à página de um projeto externo. Antes de instalar, confira as notas da versão para o seu aparelho.
+Estamos testando as versões para Windows, macOS, Linux, Android e iOS. As versões para consoles e portáteis são experimentais. Na Apple TV, estamos testando o Crystal. Para importar o jogo, escaneie o código QR com o celular. Algumas capas levam à página de um projeto externo. Antes de instalar, confira as notas da versão para o seu aparelho.
 
 ## FAQ
+
+<details>
+<summary><strong>Posso manter a abertura completa?</strong></summary>
+
+Sim. A opção **Original** reproduz toda a animação do Ω. Nos ajustes do aplicativo, abra **Abertura e cartucho**. Escolha **Curta** para começar mais rápido ou **Desativada** para pular as duas animações. Se você já tinha desativado as animações, elas continuam desativadas.
+
+</details>
 
 <details>
 <summary><strong>O download inclui os jogos?</strong></summary>
@@ -65,21 +85,23 @@ Não. Use apenas arquivos que você tem o direito de usar. Respeitamos o trabalh
 <details>
 <summary><strong>Posso escolher um idioma para cada jogo?</strong></summary>
 
-O aplicativo e cada jogo guardam o idioma separadamente. As onze edições de Game Boy, Game Boy Color e Game Boy Advance somam 41 perfis de idioma adicionais. Todas têm suporte a português do Brasil e alemão. Você pode reutilizar os arquivos de idioma que já importou se a edição e a versão forem as mesmas. Alguns perfis também exigem a versão correspondente do jogo base em inglês. Por enquanto, as cinco edições de DS usam o texto original.
+O aplicativo e cada jogo guardam o idioma separadamente. As onze edições de Game Boy, Game Boy Color e Game Boy Advance somam 41 perfis de idioma adicionais. Todas têm suporte a português do Brasil e alemão.
+
+Entre com a mesma conta para reutilizar os idiomas importados se a edição e a revisão do jogo forem as mesmas. Para Game Boy Advance, você também precisa da versão americana correspondente em inglês. As cinco edições de DS não têm perfis adicionais do Uni-Language.
 
 </details>
 
 <details>
 <summary><strong>Posso abrir a biblioteca sem entrar na conta?</strong></summary>
 
-Você precisa de uma conta ModCompass com acesso ativo. Se não conseguir entrar, confira a conexão e o status da conta antes de reinstalar o aplicativo.
+Não. Entre com uma conta aprovada no ModCompass. O aplicativo verifica seu acesso pela internet regularmente. Se não conseguir entrar, confira a conexão e o status da conta.
 
 </details>
 
 <details>
 <summary><strong>Meu progresso parece errado. O que eu faço?</strong></summary>
 
-Não salve por cima. Confira a conta, a edição, o espaço de salvamento, os mods ativos, o tempo de jogo e as insígnias. Se a cópia local e a da nuvem forem diferentes, guarde um backup das duas antes de escolher uma.
+Não sobrescreva o jogo salvo. Confira a conta, a edição, o espaço de salvamento, os mods ativos, o tempo de jogo e as insígnias. Se a cópia local e a da nuvem forem diferentes, guarde um backup das duas antes de escolher uma.
 
 </details>
 
