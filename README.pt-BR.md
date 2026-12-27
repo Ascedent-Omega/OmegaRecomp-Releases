@@ -71,7 +71,7 @@ Estamos testando as versões para Windows, macOS, Linux, Android e iOS. As vers�
 <details>
 <summary><strong>Posso manter a abertura completa?</strong></summary>
 
-Sim. A opção **Original** reproduz toda a animação do Ω. Nos ajustes do aplicativo, abra **Abertura e cartucho**. Escolha **Curta** para começar mais rápido ou **Desativada** para pular as duas animações. Se você já tinha desativado as animações, elas continuam desativadas.
+Sim. **Raios** toca o riff de guitarra original durante a abertura completa do Ω. Pressione um botão ou toque na tela para pular a abertura só desta vez. Em **Abertura e cartucho**, selecione **Desativada** para desligar as duas animações. Use **Ver abertura** para testar cada estação.
 
 </details>
 

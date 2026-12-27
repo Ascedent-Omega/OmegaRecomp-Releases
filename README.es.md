@@ -71,7 +71,7 @@ Estamos probando las versiones para Windows, macOS, Linux, Android e iOS. Las ve
 <details>
 <summary><strong>¿Puedo conservar la introducción completa?</strong></summary>
 
-Sí. **Original** reproduce la animación completa de Ω. En los ajustes del lanzador, abre **Inicio y cartucho** y elige **Breve** para empezar antes o **No** para desactivar ambas animaciones. Si ya las habías desactivado, se respeta tu elección.
+Sí. **Rayos** reproduce la introducción completa de Ω con el riff de guitarra original. Pulsa un botón o toca la pantalla para saltarla esta vez. Elige **No** en **Inicio y cartucho** para desactivar ambas animaciones. Con **Ver introducción** puedes probar cada estación.
 
 </details>
 

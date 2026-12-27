@@ -71,7 +71,7 @@ Wir testen auf Windows, macOS, Linux, Android und iOS. Die Versionen für Handhe
 <details>
 <summary><strong>Kann ich das große Intro behalten?</strong></summary>
 
-Ja. **Original** spielt die ganze Ω-Animation ab. Unter **Intro und Modul** in den Launcher-Einstellungen kannst du **Kurz** für einen schnelleren Start oder **Aus** für einen Start ohne beide Animationen wählen. Wenn du sie schon ausgeschaltet hattest, bleibt das so.
+Ja. Bei **Blitze** läuft das ganze Ω-Intro mit dem ursprünglichen Gitarrenriff. Ein Tastendruck oder ein Tippen überspringt es für diesen Start. Unter **Intro und Modul** schaltest du mit **Aus** beide Animationen ab. Mit **Intro ansehen** kannst du jede Jahreszeit ausprobieren.
 
 </details>
 

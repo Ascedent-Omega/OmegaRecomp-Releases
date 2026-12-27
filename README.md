@@ -71,7 +71,7 @@ Windows, macOS, Linux, Android and iOS are in testing. The handheld and console 
 <details>
 <summary><strong>Can I keep the full intro?</strong></summary>
 
-Yes. **Original** plays the full Ω animation. In the launcher settings, open **Intro and cartridge** and choose **Short** for a quicker start or **Off** to skip both animations. If you already turned them off, that choice stays in place.
+Yes. **Lightning** plays the full Ω intro with the original guitar riff. Press a button or tap to skip it once. To turn off both the intro and the cartridge animation, choose **Off** under **Intro and cartridge**. You can try each season with **Preview intro**.
 
 </details>
 
